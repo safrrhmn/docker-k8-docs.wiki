@@ -12,3 +12,8 @@
 `kubectl get pods                              # List all pods in the namespace`
 
 `kubectl get pod my-pod -o yaml                # Get a pod's YAML`
+
+# Deployments
+
+`kubectl get deployment my-dep` # Get deployment List
+`kubectl rollout restart deployment/frontend` # Rolling restart of the "frontend" deployment
