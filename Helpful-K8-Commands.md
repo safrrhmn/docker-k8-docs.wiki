@@ -17,3 +17,6 @@
 
 `kubectl get deployment my-dep` # Get deployment List
 `kubectl rollout restart deployment/frontend` # Rolling restart of the "frontend" deployment
+
+# Delete
+`kubectl get pods -n pspd-apis-dev --no-headers=true | awk '/^cron/{print $1}'| xargs  kubectl delete -n pspd-apis-dev pod` # Delete by name
